@@ -2,7 +2,6 @@
 #include <string>
 #include <optional>
 #include <ctime>
-#include <Windows.h>
 #include "SampleRepository.h"
 #include "OrderRepository.h"
 #include "DummyDataGenerator.h"
@@ -104,10 +103,6 @@ void printMenu() {
 } // namespace
 
 int main() {
-    // 콘솔 코드페이지가 UTF-8(65001)이 아니면 한글 출력이 깨지므로 명시적으로 설정한다.
-    SetConsoleOutputCP(CP_UTF8);
-    SetConsoleCP(CP_UTF8);
-
     SampleRepository sampleRepo("data/samples.json");
     OrderRepository orderRepo("data/orders.json");
     sampleRepo.load();

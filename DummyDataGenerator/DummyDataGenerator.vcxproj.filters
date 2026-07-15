@@ -62,4 +62,9 @@
       <Filter>데이터 파일</Filter>
     </None>
   </ItemGroup>
+  <ItemGroup>
+    <Manifest Include="app.manifest">
+      <Filter>리소스 파일</Filter>
+    </Manifest>
+  </ItemGroup>
 </Project>

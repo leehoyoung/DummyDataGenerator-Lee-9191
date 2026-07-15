@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <application xmlns="urn:schemas-microsoft-com:asm.v3">
+    <windowsSettings xmlns:ws2="http://schemas.microsoft.com/SMI/2019/WindowsSettings">
+      <!-- 프로세스의 ANSI 코드페이지를 UTF-8로 고정하여, 콘솔 출력을 위해
+           SetConsoleOutputCP 등을 코드에서 호출하지 않아도 한글이 깨지지 않도록 한다.
+           Windows 10 버전 1903 이상에서 적용된다. -->
+      <ws2:activeCodePage>UTF-8</ws2:activeCodePage>
+    </windowsSettings>
+  </application>
+</assembly>
