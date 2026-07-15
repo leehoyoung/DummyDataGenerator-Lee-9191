@@ -1,4 +1,4 @@
-#include "DummyDataGenerator.h"
+﻿#include "DummyDataGenerator.h"
 #include <stdexcept>
 #include <cmath>
 

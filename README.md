@@ -1,4 +1,4 @@
-# DummyDataGenerator
+﻿# DummyDataGenerator
 
 반도체 시료 생산주문관리 시스템(SampleOrderSystem) 개인과제의 PoC 중 하나로,
 테스트에 필요한 더미 데이터(시료/주문)를 생성하여 연결된 DB(JSON 파일)에 추가하는
