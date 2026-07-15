@@ -2,6 +2,7 @@
 #include <string>
 #include <optional>
 #include <ctime>
+#include <Windows.h>
 #include "SampleRepository.h"
 #include "OrderRepository.h"
 #include "DummyDataGenerator.h"
@@ -103,6 +104,12 @@ void printMenu() {
 } // namespace
 
 int main() {
+    // app.manifest의 activeCodePage=UTF-8 설정만으로는 Visual Studio 디버깅 실행
+    // 환경에서 콘솔 코드페이지가 UTF-8로 반영되지 않는 경우가 있어, 런타임에도
+    // 명시적으로 설정해 이중으로 보장한다.
+    SetConsoleOutputCP(CP_UTF8);
+    SetConsoleCP(CP_UTF8);
+
     SampleRepository sampleRepo("data/samples.json");
     OrderRepository orderRepo("data/orders.json");
     sampleRepo.load();
